@@ -25,7 +25,7 @@
             <div class="row flex-grow-1">
                 
               
-                <div class="col-7 p-0 position-relative border-end border-2 border-secondary-subtle">
+                <div class="col-md-7 p-0 position-relative border-end border-2 border-secondary-subtle">
   
                     <img src="assets/imagem/Moldura Floral Romântica em Aquarela.png" alt="Moldura" class="w-100 h-100 object-fit-cover animate__animated animate__fadeIn animate__slow">
                     <div class="position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
@@ -33,29 +33,30 @@
                     </div>
                 </div>
 
-                <div class="col-5 d-flex justify-content-center align-items-center">
+                <div class="col-md-5 d-flex justify-content-center align-items-center">
                     <form>
                         <div class="bg-purple">
-                            <label class="form-label mb-5">Crie sua conta:</label>
+                            <label class="form-label mb-3">Crie sua conta:</label>
                             <p>Construa seu próprio jardim do Eden!</p>
                             <div>
-                                <label for="Nome">*Nome:</label>
-                                <input class="form-control rounded-4 mb-2 bg-white" type="text" placeholder="Seu nome completo">
+                                <label class="label" for="Nome">Nome*:</label>
+                                <input id="nome" class="form-control rounded-4 mb-2 bg-white" type="text" placeholder="Seu nome completo">
                             </div>
                             <div>
-                                <label for="Email">*Email:</label>
-                                <input class="form-control rounded-4 mb-2 bg-white" type="text" placeholder="Seu email">
+                                <label class="label" for="Email">Email*:</label>
+                                <input id="email" class="form-control rounded-4 mb-2 bg-white" type="text" placeholder="Seu email">
                             </div>
                             <div>
-                                <label for="Senha">*Senha:</label>
-                                <input class="form-control rounded-4 mb-2 bg-white" type="password" placeholder="Sua senha">
+                                <label class="label" for="Senha">Senha*:</label>
+                                <input id="senha" class="form-control rounded-4 mb-2 bg-white" type="password" placeholder="Sua senha">
                             </div>
                             <div>
-                                <label for="Confirmar senha">*Confirmar Senha</label>
-                                <input class="form-control rounded-4 mb-2 bg-white" type="password" placeholder="Confirme sua senha">
+                                <label class="label" for="Confirmar senha">Confirmar Senha*:</label>
+                                <input id="confirmSenha" class="form-control rounded-4 mb-2 bg-white" type="password" placeholder="Confirme sua senha">
+                                <div id="erroSenha"></div>
                             </div>
-                            <div class="d-grid">
-                                <button type="button" class="btn btn-solid">Cadastrar</button> 
+                            <div id="botao" class="d-grid">
+                                <button type="button" onclick="add()" class="btn btn-solid mb-4">Cadastrar</button> 
                             </div>
                         </div>
                     </form>
@@ -70,5 +71,6 @@
             <small class="text-muted">Belle Fleur © 2026 — Todos os direitos reservados</small>
         </div>
     </footer>
+    <script src="script/script.js"></script>
 </body>
 </html>
