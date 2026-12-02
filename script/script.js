@@ -41,9 +41,19 @@ function add(){
                 listaUsuarios.push(user);
 
                 localStorage.setItem("usuarios", JSON.stringify(listaUsuarios));
+
+                alert("Dados enviados com sucesso!");
+                limpar();
             }
         }
 
 
     }
+}
+
+function limpar(){
+    document.getElementById("nome").value = "";
+    document.getElementById("email").value = "";
+    document. getElementById("senha").value = "";
+    document.getElementById("confirmSenha").value = "";
 }
