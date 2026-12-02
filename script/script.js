@@ -27,6 +27,8 @@ function add(){
                 }
             } else {
                 document.getElementById("erro")?.remove();
+                document.getElementById("erro1")?.remove();
+                document.getElementById("erro2")?.remove();
 
                 const user ={
                     nome: nome,
